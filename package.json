@@ -1,0 +1,10 @@
+{
+  "name": "eventpulse-root",
+  "version": "1.0.0",
+  "description": "EventPulse Root Controller",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "server": "npm run dev --prefix backend",
+    "dev": "npm run dev --prefix frontend"
+  }
+}
